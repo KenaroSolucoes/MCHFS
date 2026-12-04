@@ -633,6 +633,42 @@ form { display: grid; gap: 15px; max-width: 580px; }
   margin-top: 8px;
 }
 
+/* ---------- Road journey graphic (Mentoring Programme phases) ---------- */
+
+.road-journey { max-width: 480px; margin: 20px auto 0; }
+.road-journey img { width: 100%; display: block; }
+
+.road-legend {
+  list-style: none;
+  margin: 18px auto 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+  max-width: 480px;
+}
+
+.road-legend li {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+.road-dot {
+  flex-shrink: 0;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.road-dot-teal { background: #6b8f9e; }
+.road-dot-red { background: #c0504d; }
+.road-dot-purple { background: #9b7fc7; }
+.road-dot-yellow { background: #e0ab3c; }
+.road-dot-blue { background: #4472a8; }
+
 /* ---------- Resource list ---------- */
 
 .resource-list {
