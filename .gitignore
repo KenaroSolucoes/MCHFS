@@ -3,3 +3,4 @@ uploads/*
 !uploads/.gitkeep
 db/mchfs.sqlite
 IMAGENS da CLIENTE/
+.env
