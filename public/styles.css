@@ -633,6 +633,16 @@ form { display: grid; gap: 15px; max-width: 580px; }
   margin-top: 8px;
 }
 
+.module-photo-group {
+  margin-top: 28px;
+}
+
+.module-photo-group h4 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
 /* ---------- Road journey graphic (Mentoring Programme phases) ---------- */
 
 .road-journey { max-width: 480px; margin: 20px auto 0; }
